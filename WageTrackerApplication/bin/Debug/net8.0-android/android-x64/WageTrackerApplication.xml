@@ -1,0 +1,103 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>WageTrackerApplication</name>
+    </assembly>
+    <members>
+        <member name="F:WageTrackerApplication.Dtos.Enums.AccommodationType.None">
+            <summary>
+            Brak noclegu
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.AccommodationType.FlatRate">
+            <summary>
+            Ryczałt za nocleg
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.AccommodationType.Reimbursement">
+            <summary>
+            Zwrot faktycznych kosztów
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.AccommodationType.ProvidedByEmployer">
+            <summary>
+            Nocleg zapewniony przez pracodawcę
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.BusinessTripType.Domestic">
+            <summary>
+            Krajowa
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.BusinessTripType.International">
+            <summary>
+            Zagraniczna
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.ContractType.UoP">
+            <summary>
+            Umowa o pracę
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.ContractType.Uz">
+            <summary>
+            Umowa zlecenie
+            </summary>    
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.ContractType.UoD">
+            <summary>
+            Umowa o dzieło
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.ContractType.B2B">
+            <summary>
+            Współpraca B2B - własna działalność gospodarcza
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.LeaveType.Vacation">
+            <summary>
+            Urlop wypoczynkowy
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.LeaveType.SickLeave">
+            <summary>
+            Zwolnienie lekarskie
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.LeaveType.OccasionalLeave">
+            <summary>
+            Urlop okolicznościowy
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.TransportType.PrivateCar">
+            <summary>
+            Prywatny samochód
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.TransportType.CompanyCar">
+            <summary>
+            Służbowy samochód
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.TransportType.PublicTransport">
+            <summary>
+            Transport publiczny
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.TransportType.Airplane">
+            <summary>
+            Samolot
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.TransportType.Motorcycle">
+            <summary>
+            Motocykl
+            </summary>
+        </member>
+        <member name="F:WageTrackerApplication.Dtos.Enums.TransportType.Moped">
+            <summary>
+            Motorower
+            </summary>
+        </member>
+    </members>
+</doc>

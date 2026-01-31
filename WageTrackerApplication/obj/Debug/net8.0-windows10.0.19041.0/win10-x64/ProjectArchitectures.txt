@@ -1,0 +1,1 @@
+C:\Users\tropi\RiderProjects\WageTrackerApplication\WageTrackerApplication\WageTrackerApplication.csproj;x64
